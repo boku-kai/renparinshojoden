@@ -1,0 +1,222 @@
+{
+ "id": "w222",
+ "repo": "renparinshojoden",
+ "repository": "https://github.com/boku-kai/renparinshojoden",
+ "title": "廉頗藺相如伝",
+ "writer": "黄庭堅",
+ "script": "草書",
+ "era": "北宋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153769.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153769.jpg",
+   "width": 1961,
+   "height": 913,
+   "license": "CC0",
+   "artist": "Huang Tingjian",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Handscroll; Calligraphy",
+   "date": "circa 1095date QS:P571,+1095-00-00T00:00:00Z/9,P1480,Q572790"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153795.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b1/%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153795.jpg",
+   "width": 1961,
+   "height": 794,
+   "license": "CC0",
+   "artist": "Huang Tingjian",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Handscroll; Calligraphy",
+   "date": "circa 1095date QS:P571,+1095-00-00T00:00:00Z/9,P1480,Q572790"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153791.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e4/%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153791.jpg",
+   "width": 1961,
+   "height": 797,
+   "license": "CC0",
+   "artist": "Huang Tingjian",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Handscroll; Calligraphy",
+   "date": "circa 1095date QS:P571,+1095-00-00T00:00:00Z/9,P1480,Q572790"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153793.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/67/%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153793.jpg",
+   "width": 1961,
+   "height": 797,
+   "license": "CC0",
+   "artist": "Huang Tingjian",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Handscroll; Calligraphy",
+   "date": "circa 1095date QS:P571,+1095-00-00T00:00:00Z/9,P1480,Q572790"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153790.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d5/%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153790.jpg",
+   "width": 1961,
+   "height": 797,
+   "license": "CC0",
+   "artist": "Huang Tingjian",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Handscroll; Calligraphy",
+   "date": "circa 1095date QS:P571,+1095-00-00T00:00:00Z/9,P1480,Q572790"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w222",
+   "title": "廉頗藺相如伝 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%AE%8B_%E9%BB%83%E5%BA%AD%E5%A0%85_%E8%8D%89%E6%9B%B8%E5%BB%89%E9%A0%97%E8%97%BA%E7%9B%B8%E5%A6%82%E5%82%B3_%E5%8D%B7-Biographies_of_Lian_Po_and_Lin_Xiangru_MET_DP153769.jpg",
+   "credit": "Wikimedia Commons 「北宋 黃庭堅 草書廉頗藺相如傳 卷-Biographies of Lian Po and Lin Xiangru MET DP153769.jpg」 Huang Tingjian / CC0、「北宋 黃庭堅 草書廉頗藺相如傳 卷-Biographies of Lian Po and Lin Xiangru MET DP153795.jpg」 Huang Tingjian / CC0、「北宋 黃庭堅 草書廉頗藺相如傳 卷-Biographies of Lian Po and Lin Xiangru MET DP153791.jpg」 Huang Tingjian / CC0、「北宋 黃庭堅 草書廉頗藺相如傳 卷-Biographies of Lian Po and Lin Xiangru MET DP153793.jpg」 Huang Tingjian / CC0、「北宋 黃庭堅 草書廉頗藺相如傳 卷-Biographies of Lian Po and Lin Xiangru MET DP153790.jpg」 Huang Tingjian / CC0 — 面の順は、写真どうしの重なりと、メトロポリタン美術館の写真番号 (DP153769・790・791・793・795) の順による",
+   "frames": [
+    {
+     "file": "books/cm-w222/images/002.jpg",
+     "thumb": "books/cm-w222/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 1961,
+     "height": 794,
+     "rect": [
+      1010,
+      12,
+      939,
+      762
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/002.jpg",
+     "thumb": "books/cm-w222/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 1961,
+     "height": 794,
+     "rect": [
+      0,
+      12,
+      1010,
+      762
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/001.jpg",
+     "thumb": "books/cm-w222/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1961,
+     "height": 913,
+     "rect": [
+      763,
+      18,
+      692,
+      872
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/001.jpg",
+     "thumb": "books/cm-w222/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1961,
+     "height": 913,
+     "rect": [
+      0,
+      18,
+      763,
+      872
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/005.jpg",
+     "thumb": "books/cm-w222/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 1961,
+     "height": 797,
+     "rect": [
+      1078,
+      12,
+      819,
+      765
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/005.jpg",
+     "thumb": "books/cm-w222/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 1961,
+     "height": 797,
+     "rect": [
+      87,
+      12,
+      991,
+      765
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/003.jpg",
+     "thumb": "books/cm-w222/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 1961,
+     "height": 797,
+     "rect": [
+      1060,
+      12,
+      413,
+      765
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/003.jpg",
+     "thumb": "books/cm-w222/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 1961,
+     "height": 797,
+     "rect": [
+      63,
+      12,
+      997,
+      765
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/004.jpg",
+     "thumb": "books/cm-w222/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 1961,
+     "height": 797,
+     "rect": [
+      879,
+      12,
+      1032,
+      765
+     ]
+    },
+    {
+     "file": "books/cm-w222/images/004.jpg",
+     "thumb": "books/cm-w222/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 1961,
+     "height": 797,
+     "rect": [
+      77,
+      12,
+      802,
+      765
+     ]
+    }
+   ]
+  }
+ ]
+}
